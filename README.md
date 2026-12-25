@@ -1,14 +1,14 @@
-# 🚦 Enterprise Real-Time Traffic Prediction Dashboard
+# 🚦 Traffic Prediction Dashboard (Streamlit demo)
 
-An enterprise-level AI-powered smart city traffic analytics and congestion forecasting platform built using Machine Learning and Streamlit.
+A Streamlit demo for traffic congestion views and forecasting on a bundled dataset (`traffic_dataset.csv`, 5,000 rows; provenance not documented). Educational project — not a real-time or smart-city system.
 
 ---
 
 # 🚀 Features
 
-- AI Traffic Prediction Engine
+- Traffic prediction views
 - Congestion Risk Analysis
-- Smart City Analytics
+- Traffic analytics charts
 - Traffic Density Forecasting
 - KPI Monitoring Dashboard
 - Interactive Charts & Heatmaps
@@ -35,37 +35,26 @@ An enterprise-level AI-powered smart city traffic analytics and congestion forec
 
 ```bash
 pip install -r requirements.txt
-python train_model.py
-streamlit run app.py
+streamlit run enterprise-traffic-prediction-dashboard.py
 ```
 📊 Dashboard Modules
 Dashboard
 Traffic KPIs
 Congestion Monitoring
-Smart Route Analytics
+Route analytics views
 Analytics
 Traffic Heatmaps
 Peak Hour Forecasting
 Feature Importance
 Prediction Engine
-AI traffic forecasting
+Traffic forecasting views
 Congestion risk analysis
 Route optimization insights
 Reports
 Downloadable reports
 Executive summaries
-AI traffic insights
+Traffic insights
 
-🎯 Resume Value
-
-This project demonstrates:
-
-Machine Learning
-Predictive Analytics
-Smart City AI Systems
-Business Intelligence
-Interactive Dashboards
-End-to-End ML Systems
 
 👨‍💻 Author
 
